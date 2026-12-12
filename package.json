@@ -1,0 +1,33 @@
+{
+  "name": "api-time-machine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "API time machine: record real API responses into a cassette and replay them locally with simulated delays, errors, outages and contract drift.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-check --tsconfig ./jsconfig.json",
+    "test": "node tests/api-time-machine.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@monos/ui": "github:aa-blinov/monos-ui",
+    "lucide-svelte": "^0.302.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^3.1.2",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "svelte": "^4.2.19",
+    "svelte-check": "^4.0.0",
+    "tailwindcss": "^3.4.17",
+    "vite": "^5.4.11"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true
+  }
+}
